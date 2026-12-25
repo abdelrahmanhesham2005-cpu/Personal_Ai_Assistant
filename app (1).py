@@ -1,7 +1,7 @@
 import streamlit as st
 from groq import Groq
 
-st.title("🤖Personal AI Assistant")
+st.title("🤖 Personal AI Assistant")
 client = Groq(api_key=st.secrets["GROQ_API_KEY"])
 
 if "chat" not in st.session_state:
